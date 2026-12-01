@@ -8,8 +8,8 @@
     "start": "node sweepjsd"
   },
   "dependencies": {
-    "koa": "^1.2",
+    "koa": "^3.3",
     "koa-static": "^2.0",
-    "ws": "^1.1"
+    "ws": "^8.23"
   }
 }
